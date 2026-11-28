@@ -1,0 +1,8 @@
+{
+  "name": "Remix AutoTask",
+  "description": "Multi-tab Android WebView automation runner with local account vault and XLSX export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
